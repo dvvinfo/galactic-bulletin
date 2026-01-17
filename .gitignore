@@ -1,8 +1,8 @@
 /.env
 /.vscode
-/config/*
-/data/*
-/logs/*
-/www/**
+# /config/*
+/data/mysql*
+# /logs/*
+# /www/**
 .DS_Store
 /buildtest
